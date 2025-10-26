@@ -1,0 +1,58 @@
+---
+title: "Task1"
+author: "Zaluska Anastasiia"
+date: "14.10.25"
+format:
+  html:
+    embed-resources: true
+editor: source
+---
+
+## Question 1 title Atomic Types
+Create the following variables related to your chosen object:
+
+- **4 numeric** values (e.g., population, temperature, size, rating)  
+- **3 integer** values (e.g., number of moons, buildings, inhabitants)  
+- **2 logical** values (e.g., `has_water`, `is_inhabited`)  
+- **3 character** values (e.g., `name`, `region`, `category`)
+My topic Planet Aurora
+
+
+Question description
+
+```{r}
+#Atomic Types code for solving task
+# Numeric values
+temperature <- 23.7        # average temperature (°C)
+radius <- 6740.5           # radius (km)
+gravity <- 9.8             # gravity (m/s²)
+atmospheric_pressure <- 1.2 # pressure (atm)
+
+# Integer values
+moons <- 2L
+volcanoes <- 154L
+cities <- 12L
+
+# Logical values
+has_water <- TRUE
+is_inhabited <- FALSE
+
+# Character values
+planet_name <- "Aurora"
+region <- "Epsilon Eridani"
+category <- "Terrestrial"
+
+
+
+
+```
+
+
+## Question N title
+
+Question description
+
+```{r}
+# code for solving task
+```
+
